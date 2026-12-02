@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d5c8f">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-wPJmDH+D95ZkTw4rfPMpt0+62R0/OMegpCsTQfMTbyw='; script-src 'sha256-Kc/jtZhoo918dQCuLylu0xcrWlyM5mmfX9IGreVNV18='; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Moneyflow - Personal Finance: downloads</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --primary:#1d5c8f; --primary-contrast:#ffffff; --bg:#ffffff; --surface:#f4f5f8; --fg:#1a1a1a;
+  --muted:#4a4f57; --expense:#b52a2a; --highlight:#8f5f00; --chip-fg:#1565c0; --chip-bg:#e1ecfb;
+  --ok-fg:#1a6e3c; --ok-bg:#e2f0e8; --line:#d9dde3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary:#8cc4f0; --primary-contrast:#0a2740; --bg:#121212; --surface:#1e1e1e; --fg:#eaeaea;
+    --muted:#b0b6bf; --expense:#e87070; --highlight:#e69f00; --chip-fg:#64b5f6; --chip-bg:#0d2140;
+    --ok-fg:#6fcf97; --ok-bg:#102a1c; --line:#333740;
+  }
+}
+* { box-sizing: border-box; }
+body { margin:0; font:16px/1.5 "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color:var(--fg); background:var(--bg); }
+header.brand { background:var(--primary); color:var(--primary-contrast); padding:28px 32px 22px; }
+.wordmark { display:block; font-size:1.6rem; font-weight:700; letter-spacing:.2px; }
+.tagline { margin:4px 0 0; opacity:.92; }
+.stripe { height:6px; background:linear-gradient(90deg,#e69f00 0 14.2857%,#56b4e9 0 28.5714%,#009e73 0 42.8571%,#f0e442 0 57.1428%,#0072b2 0 71.4285%,#d55e00 0 85.7142%,#cc79a7 0 100%); }
+main { margin:0; padding:24px 32px 48px; }
+.cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr)); gap:16px; align-items:start; margin-bottom:16px; }
+.stack { display:flex; flex-direction:column; gap:16px; min-width:0; }
+.stack > section, .hero, .shots { margin:0; }
+.shots, footer.legal { margin-top:16px; }
+.hero { margin-bottom:16px; }
+section.card { background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--primary); border-radius:12px; padding:16px 18px; margin:0; }
+section.card.caution { border-left-color:var(--highlight); }
+h2 { font-size:1.1rem; color:var(--primary); margin:0 0 8px; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+ul { padding-left:20px; margin:8px 0; }
+li { margin:4px 0; }
+li::marker { color:var(--primary); }
+.chip { display:inline-block; font-size:.8rem; font-weight:600; padding:2px 10px; border-radius:999px; background:var(--chip-bg); color:var(--chip-fg); }
+.button { display:inline-flex; align-items:center; min-height:44px; padding:10px 18px; border-radius:10px; background:var(--primary); color:var(--primary-contrast); text-decoration:none; font-weight:700; }
+.button:focus-visible, a:focus-visible { outline:3px solid var(--highlight); outline-offset:2px; }
+a { color:var(--primary); }
+code { font-family:ui-monospace,Consolas,monospace; word-break:break-all; background:var(--bg); border:1px solid var(--line); border-radius:4px; padding:0 4px; }
+.muted { color:var(--muted); }
+.warn { color:var(--expense); font-weight:700; }
+.ok { color:var(--ok-fg); background:var(--ok-bg); padding:6px 10px; border-radius:8px; }
+.beta { color:var(--highlight); font-weight:700; }
+
+.brandrow { display:flex; align-items:center; gap:12px; }
+.brandrow img { border-radius:10px; width:48px; height:48px; }
+.hero { display:flex; gap:20px; align-items:center; flex-wrap:wrap; }
+.hero img { width:200px; max-width:100%; height:auto; border-radius:16px; border:1px solid var(--line); }
+.hero .text { flex:1 1 240px; }
+.lede { margin:0 0 8px; font-size:1.05rem; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:12px; }
+.grid img { width:100%; height:auto; border-radius:10px; border:1px solid var(--line); background:var(--bg); }
+footer.legal { color:var(--muted); font-size:.9rem; text-align:left; margin-top:8px; }
+</style>
+</head>
+<body>
+<header class="brand">
+  <div class="brandrow">
+    <img src="images/logo-150.png" alt="" width="48" height="48">
+    <span class="wordmark">Moneyflow</span>
+  </div>
+  <p class="tagline">See where your money comes from and where it goes. Import your own statements and payslips; your data stays encrypted on your PC.</p>
+</header>
+<div class="stripe" aria-hidden="true"></div>
+<main>
+  <section class="card hero">
+    <img src="images/box-1080x1080.png" alt="Moneyflow - Personal Finance box art" width="200" height="200">
+    <div class="text">
+      <p class="lede">Moneyflow runs entirely on your own computer.</p>
+      <p class="muted">Download statements and payslips as you normally do, drop them in, and see your money flow: what came in, where it went, and what is left.</p>
+    </div>
+  </section>
+
+  <div class="cols">
+    <div class="stack">
+      <section class="card" aria-live="polite">
+        <p id="status" role="status" class="muted">Checking the latest release...</p>
+        <div id="release" hidden>
+          <h2>Latest release <span id="version" class="chip"></span></h2>
+          <div id="security" hidden></div>
+          <ul id="notes"></ul>
+          <div id="download"></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Microsoft Store</h2>
+        <p class="muted">Moneyflow - Personal Finance (version 1.0.1) has been submitted to the Microsoft Store. It is not available to install there yet.</p>
+      </section>
+
+      <section class="card caution">
+        <h2>Good to know</h2>
+        <ul>
+          <li><span class="beta">This is a Beta release.</span> It is not fully tested. Keep your original statements and regular backups.</li>
+          <li>This version is for United States accounts in US dollars. Other countries and currencies are not supported yet.</li>
+          <li>Password-protected PDFs and scanned pages are not supported yet.</li>
+          <li>Not every bank or payroll format is recognized yet. A file the app cannot read with confidence is held and not imported by guesswork.</li>
+          <li>Check imported figures against your statements. The app is not financial or tax advice.</li>
+          <li>If you lose both your passphrase and your recovery key, your data cannot be recovered.</li>
+          <li>Your data is kept in a "Moneyflow" folder in your user folder and stays there if you uninstall. Back up anyway.</li>
+          <li>The app uses the Microsoft Edge WebView2 component that comes with Windows to show its window.</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="stack">
+      <section class="card">
+        <h2>What you can do</h2>
+        <ul>
+          <li>Import CSV, XLSX and PDF files</li>
+          <li>See income and expenses, and how money flows between them</li>
+          <li>Sort spending with categories, rules and tags</li>
+          <li>Light and dark mode</li>
+          <li>Add entries by hand</li>
+          <li>Built-in help that says what each file needs</li>
+          <li>See money in and out over time in Reports</li>
+          <li>Keep separate profiles</li>
+          <li>Back up and restore your data</li>
+          <li>See alerts for files that need attention and for overdue backups</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Private by design</h2>
+        <ul>
+          <li>Your data is stored encrypted on your PC and opens with your passphrase</li>
+          <li>Nothing is sent anywhere unless you turn on update checks</li>
+          <li>Statements are read by a separate, restricted process</li>
+          <li>No bank connections, bank logins, ads or tracking</li>
+        </ul>
+      </section>
+
+      <section class="card caution">
+        <h2>Before you install</h2>
+        <ul>
+          <li>Windows may show "Windows protected your PC" because the app is not code-signed yet. Choose <em>More info</em>, then <em>Run anyway</em>.</li>
+          <li>To check a download, compare its SHA-256 with the value shown above. In PowerShell: <code>Get-FileHash &lt;file&gt; -Algorithm SHA256</code></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+
+  <section class="card shots">
+    <h2>Screenshots</h2>
+    <div class="grid">
+      <img src="images/screenshot-01-light-and-dark.png" alt="Moneyflow in light and dark mode" loading="lazy" width="1366" height="768">
+      <img src="images/screenshot-02-home-light.png" alt="Moneyflow home screen in light mode" loading="lazy" width="1366" height="768">
+      <img src="images/screenshot-03-flow-dark.png" alt="Money flow view in dark mode" loading="lazy" width="1366" height="768">
+      <img src="images/screenshot-04-transactions-light.png" alt="Transactions list in light mode" loading="lazy" width="1366" height="768">
+      <img src="images/screenshot-05-reports-dark.png" alt="Reports view in dark mode" loading="lazy" width="1366" height="768">
+      <img src="images/screenshot-06-import-light.png" alt="Import screen in light mode" loading="lazy" width="1366" height="768">
+      <img src="images/screenshot-07-expenses-light.png" alt="Expenses view in light mode" loading="lazy" width="1366" height="768">
+      <img src="images/screenshot-08-help-dark.png" alt="Help screen in dark mode" loading="lazy" width="1366" height="768">
+    </div>
+    <p class="muted">Screenshots use made-up data only.</p>
+  </section>
+
+  <footer class="legal">&copy; 2026 Wise Tech. All rights reserved.</footer>
+</main>
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var status = $("status");
+
+  function showStatus(msg) {
+    status.textContent = msg;
+    status.hidden = false;
+  }
+
+  function isHttps(u) {
+    try { return new URL(u).protocol === "https:"; } catch (e) { return false; }
+  }
+
+  function addNote(text) {
+    var li = document.createElement("li");
+    li.textContent = text;
+    $("notes").appendChild(li);
+  }
+
+  function render(m) {
+    $("version").textContent = "Version " + m.version;
+    if (m.security && m.security.flagged) {
+      var box = $("security");
+      box.hidden = false;
+      var line = document.createElement("p");
+      line.className = "warn";
+      line.textContent = "Security update (" + String(m.security.severity || "unknown") + "). " +
+        String(m.security.mitigation || "");
+      box.appendChild(line);
+      if (m.security.advisoryUrl && isHttps(m.security.advisoryUrl)) {
+        var a = document.createElement("a");
+        a.href = m.security.advisoryUrl;
+        a.rel = "noopener noreferrer";
+        a.textContent = "Advisory";
+        box.appendChild(a);
+      }
+    }
+    (Array.isArray(m.notes) ? m.notes : []).forEach(addNote);
+
+    var dl = $("download");
+    var art = (Array.isArray(m.artifacts) ? m.artifacts : []).filter(function (a) {
+      return a && a.target === "win-x64-portable" && isHttps(a.url);
+    })[0];
+    if (art) {
+      var link = document.createElement("a");
+      link.className = "button";
+      link.href = art.url;
+      link.rel = "noopener noreferrer";
+      link.textContent = "Download for Windows";
+      dl.appendChild(link);
+      var info = document.createElement("p");
+      info.className = "muted";
+      info.textContent = "Size: " + (art.size / 1048576).toFixed(1) + " MB. SHA-256: ";
+      var code = document.createElement("code");
+      code.textContent = String(art.sha256 || "not provided");
+      info.appendChild(code);
+      dl.appendChild(info);
+    } else {
+      var none = document.createElement("p");
+      none.className = "muted";
+      none.textContent = "No Windows download is published for this release.";
+      dl.appendChild(none);
+    }
+    $("release").hidden = false;
+  }
+
+  fetch("../latest.json", { cache: "no-store", credentials: "omit" })
+    .then(function (r) {
+      if (r.status === 404) { throw new Error("none"); }
+      if (!r.ok) { throw new Error("http"); }
+      return r.json();
+    })
+    .then(function (m) {
+      if (!m || typeof m.version !== "string" || m.version === "0.0.0") {
+        throw new Error("none");
+      }
+      status.hidden = true;
+      render(m);
+    })
+    .catch(function (e) {
+      if (e && e.message === "none") {
+        showStatus("No release has been published yet.");
+      } else {
+        showStatus("Could not check for the latest release. Please try again later.");
+      }
+    });
+})();
+</script>
+</body>
+</html>
