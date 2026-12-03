@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#1d5c8f">
 <link rel="shortcut icon" type="image/x-icon" href="images/favicon.ico">
+<script src="js/lightbox.js" defer></script>
 <title>Moneyflow - Personal Finance</title>
 <style>
 :root {
@@ -58,6 +59,16 @@ code { font-family:ui-monospace,Consolas,monospace; word-break:break-all; backgr
 .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:12px; }
 .grid img { width:100%; height:auto; border-radius:10px; border:1px solid var(--line); background:var(--bg); }
 footer.legal { color:var(--muted); font-size:.9rem; text-align:left; margin-top:8px; }
+/* Screenshot lightbox */
+.grid a.shot { display:block; border-radius:10px; cursor:zoom-in; }
+.grid a.shot:focus-visible { outline:3px solid var(--highlight); outline-offset:2px; }
+.lightbox { border:none; padding:0; background:transparent; max-width:100vw; max-height:100vh; width:100%; height:100%; }
+.lightbox::backdrop { background:rgba(0,0,0,.85); }
+.lightbox .frame { position:relative; width:100%; height:100%; display:flex; align-items:center; justify-content:center; padding:56px 16px 16px; box-sizing:border-box; }
+.lightbox img { max-width:100%; max-height:100%; width:auto; height:auto; border-radius:10px; box-shadow:0 8px 32px rgba(0,0,0,.5); }
+.lightbox .close { position:absolute; top:12px; right:12px; min-width:44px; min-height:44px; border:none; border-radius:10px; background:var(--surface); color:var(--fg); font-size:1.4rem; cursor:pointer; }
+.lightbox .caption { position:absolute; left:16px; bottom:12px; color:#fff; margin:0; font-size:.95rem; }
+.lightbox .close:focus-visible { outline:3px solid var(--highlight); outline-offset:2px; }
 </style>
 </head>
 <body>
@@ -69,13 +80,20 @@ footer.legal { color:var(--muted); font-size:.9rem; text-align:left; margin-top:
   <p class="tagline">See where your money comes from and where it goes. Import your own statements and payslips; your data stays encrypted on your device (Desktop or Mobile).</p>
 </header>
 <div class="stripe" aria-hidden="true"></div>
+<dialog id="lightbox" class="lightbox" aria-label="Screenshot viewer">
+  <div class="frame">
+    <button type="button" class="close" aria-label="Close screenshot">&times;</button>
+    <img alt="">
+    <p class="caption"></p>
+  </div>
+</dialog>
 <main>
   <div class="cols">
 
   <section class="card hero">
   
     <img src="images/wordmark-light.svg" alt="Moneyflow - Personal Finance box art" width="200" height="200">
-    <div class="text" style = "flex:0 0 1100px">
+    <div class="text" style = "flex:0 1 1100px">
       <p class="lede">Moneyflow, is the personal finance app running entirely on your own device</p>
       <p class="muted">No ads, no data selling and no tracking. It never connects to your bank. There are no bank logins, no account linking. Download statements and payslips as you normally do, drop them in, and see your money flow: what came in, where it went, and what is left.</p>
     </div>
@@ -145,14 +163,30 @@ footer.legal { color:var(--muted); font-size:.9rem; text-align:left; margin-top:
   <section class="card shots">
     <h2>Screenshots</h2>
     <div class="grid">
-      <img src="images/screenshot-01-light-and-dark.png" alt="Moneyflow in light and dark mode" loading="lazy" width="1366" height="768">
-      <img src="images/screenshot-02-home-light.png" alt="Moneyflow home screen in light mode" loading="lazy" width="1366" height="768">
-      <img src="images/screenshot-03-flow-dark.png" alt="Money flow view in dark mode" loading="lazy" width="1366" height="768">
-      <img src="images/screenshot-04-transactions-light.png" alt="Transactions list in light mode" loading="lazy" width="1366" height="768">
-      <img src="images/screenshot-05-reports-dark.png" alt="Reports view in dark mode" loading="lazy" width="1366" height="768">
-      <img src="images/screenshot-06-import-light.png" alt="Import screen in light mode" loading="lazy" width="1366" height="768">
-      <img src="images/screenshot-07-expenses-light.png" alt="Expenses view in light mode" loading="lazy" width="1366" height="768">
-      <img src="images/screenshot-08-help-dark.png" alt="Help screen in dark mode" loading="lazy" width="1366" height="768">
+	<a class="shot" href="images/screenshot-01-light-and-dark.png" data-caption="Moneyflow in light and dark mode">
+	  <img src="images/screenshot-01-light-and-dark.png" alt="Moneyflow in light and dark mode" loading="lazy" width="1366" height="768">
+	</a>
+	<a class="shot" href="images/screenshot-02-home-light.png" data-caption="Moneyflow home screen in light mode">
+	  <img src="images/screenshot-02-home-light.png" alt="Moneyflow home screen in light mode" loading="lazy" width="1366" height="768">
+	</a>
+	<a class="shot" href="images/screenshot-03-flow-dark.png" data-caption="Money flow view in dark mode">
+	  <img src="images/screenshot-03-flow-dark.png" alt="Money flow view in dark mode" loading="lazy" width="1366" height="768">
+	</a>
+	<a class="shot" href="images/screenshot-04-transactions-light.png" data-caption="Transactions list in light mode">
+	  <img src="images/screenshot-04-transactions-light.png" alt="Transactions list in light mode" loading="lazy" width="1366" height="768">
+	</a>
+	<a class="shot" href="images/screenshot-05-reports-dark.png" data-caption="Reports view in dark mode">
+	  <img src="images/screenshot-05-reports-dark.png" alt="Reports view in dark mode" loading="lazy" width="1366" height="768">
+	</a>
+	<a class="shot" href="images/screenshot-06-import-light.png" data-caption="Import screen in light mode">
+	  <img src="images/screenshot-06-import-light.png" alt="Import screen in light mode" loading="lazy" width="1366" height="768">
+	</a>
+	<a class="shot" href="images/screenshot-07-expenses-light.png" data-caption="Expenses view in light mode">
+	  <img src="images/screenshot-07-expenses-light.png" alt="Expenses view in light mode" loading="lazy" width="1366" height="768">
+	</a>
+	<a class="shot" href="images/screenshot-08-help-dark.png" data-caption="Help screen in dark mode">
+	  <img src="images/screenshot-08-help-dark.png" alt="Help screen in dark mode" loading="lazy" width="1366" height="768">
+	</a>
     </div>
     <p class="muted">Screenshots use made-up data only.</p>
   </section>
