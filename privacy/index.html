@@ -51,9 +51,9 @@ footer.legal { color:var(--muted); font-size:.9rem; margin-top:32px; border-top:
 <div class="stripe" aria-hidden="true"></div>
 <main>
   <h1>Moneyflow - Personal Finance privacy policy</h1>
-  <p class="muted">Effective date: December 6, 2026</p>
+  <p class="muted">Effective date: December 18, 2026</p>
 
-  <p>Moneyflow - Personal Finance (&quot;Moneyflow&quot;) is a personal finance app that runs on your own computer. This policy explains what it handles and what leaves your computer.</p>
+  <p>Moneyflow - Personal Finance (&quot;Moneyflow&quot;) is a personal finance app that runs on your own device: a Windows computer or an Android phone. This policy explains what it handles and what leaves your device.</p>
 
   <h2>What the app handles</h2>
   <p>You choose what to put into it: bank and card statements, payslips and entries you type. These contain financial information such as dates, amounts, descriptions of transactions, pay details, institution names and the last four digits of account or card numbers.</p>
@@ -61,35 +61,44 @@ footer.legal { color:var(--muted); font-size:.9rem; margin-top:32px; border-top:
 
   <h2>Where it is stored</h2>
   <ul>
-    <li>On your computer, in an encrypted database that opens with your passphrase. Its backups are encrypted too.</li>
-    <li>Backups go to a folder you choose. If that folder is synchronized by a cloud service, that service holds an encrypted copy under its own terms.</li>
+    <li>On your device, in an encrypted database that opens with your passphrase. Its backups are encrypted too. On Android the database sits in the app's private storage, and the app turns off Android's own cloud backup, so the system does not copy it anywhere.</li>
+    <li>Backups go to a folder or file you choose. On Android you choose it in the system's own file dialogs, and the app can only read or write the files you pick. If that location is synchronized by a cloud service, such as Google Drive, that service holds an encrypted copy under its own terms.</li>
     <li>Reports or other files you export are not encrypted once saved.</li>
   </ul>
-  <p>The publisher does not receive your data, has no copy of it and cannot recover it.</p>
+  <p>The publisher does not receive your data, has no copy of it and cannot recover it. If you lose your passphrase and your recovery key, your data cannot be opened.</p>
+
+  <h2>Fingerprint unlock (Android, optional)</h2>
+  <p>If you turn it on, the app uses Android's own fingerprint prompt. A key held by the phone's secure hardware, which never leaves it, protects your unlock key. The app never sees or stores your fingerprint. If the phone's fingerprints change, fingerprint unlock turns itself off and you unlock with your passphrase. The phone's screen PIN alone does not unlock the app. You can turn it off at any time in Settings.</p>
 
   <h2>What is sent over the internet</h2>
-  <p>Nothing, unless you turn on update checks, which the app offers when you start and keeps under App settings, Updates. They are off until you turn them on.</p>
+  <p><strong>Android.</strong> Nothing. The Android app does not ask for permission to use the internet and makes no network connections. Updates come through Google Play.</p>
+  <p><strong>Windows.</strong> Nothing, unless you turn on update checks, which the app offers when you start and keeps under App settings, Updates. They are off until you turn them on.</p>
   <p>If you turn it on, the app requests a small signed file that announces new versions, from a page hosted on GitHub Pages. The request carries the app's version and your operating system. As with any web request, the host can see your IP address; GitHub's privacy statement covers what it keeps. No financial data, identifiers or usage information is sent. The check runs when you ask, and, if you also choose it, at unlock at most once every two weeks.</p>
   <p>The app has no advertising, analytics or crash reporting. It does not connect to banks.</p>
+
+  <h2>Permissions</h2>
+  <p>On Android the only permission the app requests is the system's biometric permission, used for the optional fingerprint unlock.</p>
 
   <h2>Feedback and ratings</h2>
   <ul>
     <li><strong>Email.</strong> Send feedback in the app, and "Still stuck? Email us", open your own mail app with a message to the address below, filled in with the app's version, how it was installed, and your operating system and processor type. Nothing is sent until you send it from your mail app, and you can change or delete anything first. The publisher uses what you send only to answer you and to improve the app, keeps it no longer than needed for that, and does not share it.</li>
-    <li><strong>Ratings.</strong> Rate Moneyflow opens the store's own review page; what you write there is covered by the store's terms. Whether the app has asked you for a rating, and how you answered, is kept on your computer only.</li>
-    <li><strong>The tour.</strong> Watch the tour, in Help and at the end of setup, opens a page on our website in your browser. The video there plays from YouTube only when you press Play, using YouTube's privacy-enhanced player under Google's terms. The app itself sends nothing.</li>
+    <li><strong>Ratings.</strong> Rate Moneyflow opens the store's own review page; what you write there is covered by the store's terms. Whether the app has asked you for a rating, and how you answered, is kept on your device only.</li>
+    <li><strong>The tour.</strong> Where the app shows it, Watch the tour, in Help and at the end of setup, opens a page on our website in your browser. The video there plays from YouTube only when you press Play, using YouTube's privacy-enhanced player under Google's terms. The app itself sends nothing.</li>
   </ul>
 
   <h2>Sharing</h2>
-  <p>The publisher does not sell or share your information, and has none to share.</p>
+  <p>The publisher does not sell or share your information, and has none to share. The app store (Google Play or the Microsoft Store) may collect its own information about installs and ratings under its own terms.</p>
 
   <h2>The window the app runs in</h2>
   <p>On Windows the app shows its screens with Microsoft Edge WebView2, a component of Windows made by Microsoft. The app turns off the component's password saving, autofill, web reputation checks and crash report uploads. The component is updated by Microsoft and may send its own diagnostic data as your Windows settings allow; Microsoft's privacy statement covers that.</p>
+  <p>On Android the app shows its screens with Android System WebView, a component of Android made by Google and updated through Google Play. The app has no internet permission, so the screens it shows cannot reach the network.</p>
 
   <h2>Your choices</h2>
   <ul>
-    <li>Turn update checks off again at any time in Settings.</li>
+    <li>Turn update checks off again at any time in Settings (Windows).</li>
+    <li>Turn fingerprint unlock off at any time in Settings (Android).</li>
     <li>See and change your information in the app.</li>
-    <li>Delete it by deleting profiles, or by removing the app and its data folder and backups. The Microsoft Store version keeps its data in a "Moneyflow" folder in your user folder. Uninstalling the app leaves that folder and your backups in place; delete them yourself to remove your data.</li>
+    <li>Delete it by deleting profiles, or by removing the app and its data. On Android, uninstalling the app deletes its data from the phone; backup files you saved stay where you put them, so delete them yourself. The Microsoft Store version keeps its data in a "Moneyflow" folder in your user folder. Uninstalling the app leaves that folder and your backups in place; delete them yourself to remove your data.</li>
   </ul>
 
   <h2>Children</h2>
