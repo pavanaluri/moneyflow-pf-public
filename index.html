@@ -94,13 +94,13 @@ footer.legal { color:var(--muted); font-size:.9rem; text-align:left; margin-top:
   
     <img src="images/wordmark-light.svg" alt="Moneyflow - Personal Finance box art" width="200" height="200">
     <div class="text" style = "flex:0 1 1100px">
-      <p class="lede">Moneyflow, is the personal finance app running entirely on your own device</p>
+      <p class="lede">Moneyflow is the personal finance app that runs entirely on your own device</p>
       <p class="muted">No ads, no data selling and no tracking. It never connects to your bank. There are no bank logins, no account linking. Download statements and payslips as you normally do, drop them in, and see your money flow: what came in, where it went, and what is left.</p>
     </div>
  <div></div>
   <section class="card">
 	<h2>Microsoft Store</h2>
-	<p>Moneyflow is now available in the Microsoft Store.</p>
+	<p>Moneyflow for Windows is available in the Microsoft Store.</p>
 	<a href="https://apps.microsoft.com/detail/9nvbd5gg2llc?cid=DevShareMCLPCS" target="_blank" >
 	<img src="images/get-it-from-MS_en-US.png" width="200"/></a>
   </section>
@@ -117,10 +117,10 @@ footer.legal { color:var(--muted); font-size:.9rem; text-align:left; margin-top:
       <section class="card">
         <h2>Private by design</h2>
         <ul>
-          <li>Your data is stored encrypted on your PC and opens with your passphrase</li>
-          <li>Nothing is sent anywhere unless you turn on update checks</li>
-          <li>Statements are read by a separate, restricted process</li>
+          <li>Your data is stored encrypted on your own device and opens with your passphrase</li>
           <li>No bank connections, bank logins, ads or tracking</li>
+          <li>On iPhone and iPad the app makes no network connections at all</li>
+          <li>On Windows nothing is sent anywhere unless you turn on update checks, and statements are read by a separate, restricted process</li>
         </ul>
       </section>
       <section class="card">
@@ -133,7 +133,7 @@ footer.legal { color:var(--muted); font-size:.9rem; text-align:left; margin-top:
           <li>Add entries by hand</li>
           <li>Built-in help that says what each file needs</li>
           <li>See money in and out over time in Reports</li>
-          <li>Keep separate profiles</li>
+          <li>Keep separate profiles, each with its own currency, date format and number format</li>
           <li>Back up and restore your data</li>
           <li>See alerts for files that need attention and for overdue backups</li>
         </ul>
@@ -142,22 +142,31 @@ footer.legal { color:var(--muted); font-size:.9rem; text-align:left; margin-top:
     </div>
 
     <div class="stack">
-      <section class="card caution">
-        <h2>Before you install</h2>
+      <section class="card">
+        <h2>iPhone and iPad</h2>
         <ul>
-          <li>Windows may show "Windows protected your PC" because the app is not code-signed yet. Choose <em>More info</em>, then <em>Run anyway</em>.</li>
-          <li>To check a download, compare its SHA-256 with the value shown above. In PowerShell: <code>Get-FileHash &lt;file&gt; -Algorithm SHA256</code></li>
+          <li>Unlock with your passphrase, or optionally Face ID or Touch ID</li>
+          <li>Save encrypted backups to Files and restore them later</li>
+          <li>Optional Home Screen widgets and an Apple Watch glance that show percentages and category names, never amounts</li>
+          <li>Needs iOS 17 or later</li>
         </ul>
       </section>
       <section class="card caution">
         <h2>Good to know</h2>
         <ul>
-          <li><span class="beta">This is a Beta release.</span> It is not fully tested. Keep your original statements and regular backups.</li>
-          <li>This version is for United States accounts in US dollars. Other countries and currencies are not supported yet.</li>
+          <li>Keep your original statements and regular backups.</li>
           <li>Password-protected PDFs and scanned pages are not supported yet.</li>
           <li>Not every bank or payroll format is recognized yet. A file the app cannot read with confidence is held and not imported by guesswork.</li>
+          <li>The app is in English. Amounts and dates follow your profile's country.</li>
           <li>Check imported figures against your statements. The app is not financial or tax advice.</li>
           <li>If you lose both your passphrase and your recovery key, your data cannot be recovered.</li>
+        </ul>
+      </section>
+      <section class="card caution">
+        <h2>Windows version</h2>
+        <ul>
+          <li><span class="beta">The Windows version is a Beta release.</span> It is not fully tested.</li>
+          <li>A copy downloaded outside the Microsoft Store is not code-signed, so Windows may show "Windows protected your PC". Choose <em>More info</em>, then <em>Run anyway</em>.</li>
           <li>Your data is kept in a "Moneyflow" folder in your user folder and stays there if you uninstall. Back up anyway.</li>
           <li>The app uses the Microsoft Edge WebView2 component that comes with Windows to show its window.</li>
         </ul>
@@ -166,7 +175,7 @@ footer.legal { color:var(--muted); font-size:.9rem; text-align:left; margin-top:
   </div>
 
   <section class="card shots">
-    <h2>Screenshots</h2>
+    <h2>Screenshots (Windows)</h2>
     <div class="grid">
 	<a class="shot" href="images/screenshot-01-light-and-dark.png" data-caption="Moneyflow in light and dark mode">
 	  <img src="images/screenshot-01-light-and-dark.png" alt="Moneyflow in light and dark mode" loading="lazy" width="1366" height="768">
