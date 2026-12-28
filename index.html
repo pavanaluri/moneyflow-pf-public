@@ -6,78 +6,16 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#1d5c8f">
 <link rel="shortcut icon" type="image/x-icon" href="images/favicon.ico">
-<script src="js/lightbox.js" defer></script>
 <title>Moneyflow - Personal Finance</title>
-<style>
-:root {
-  color-scheme: light dark;
-  --primary:#1d5c8f; --primary-contrast:#ffffff; --bg:#ffffff; --surface:#f4f5f8; --fg:#1a1a1a;
-  --muted:#4a4f57; --expense:#b52a2a; --highlight:#8f5f00; --chip-fg:#1565c0; --chip-bg:#e1ecfb;
-  --ok-fg:#1a6e3c; --ok-bg:#e2f0e8; --line:#d9dde3;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --primary:#8cc4f0; --primary-contrast:#0a2740; --bg:#121212; --surface:#1e1e1e; --fg:#eaeaea;
-    --muted:#b0b6bf; --expense:#e87070; --highlight:#e69f00; --chip-fg:#64b5f6; --chip-bg:#0d2140;
-    --ok-fg:#6fcf97; --ok-bg:#102a1c; --line:#333740;
-  }
-}
-* { box-sizing: border-box; }
-body { margin:0; font:16px/1.5 "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color:var(--fg); background:var(--bg); }
-header.brand { background:var(--primary); color:var(--primary-contrast); padding:28px 32px 22px; }
-.wordmark { display:block; font-size:1.6rem; font-weight:700; letter-spacing:.2px; }
-.tagline { margin:4px 0 0; opacity:.92; }
-.stripe { height:6px; background:linear-gradient(90deg,#e69f00 0 14.2857%,#56b4e9 0 28.5714%,#009e73 0 42.8571%,#f0e442 0 57.1428%,#0072b2 0 71.4285%,#d55e00 0 85.7142%,#cc79a7 0 100%); }
-main { margin:0; padding:24px 32px 48px; }
-.cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr)); gap:16px; align-items:start; margin-bottom:16px; }
-.stack { display:flex; flex-direction:column; gap:16px; min-width:0; }
-.stack > section, .hero, .shots { margin:0; }
-.shots, footer.legal { margin-top:16px; }
-.hero { margin-bottom:16px; }
-section.card { background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--primary); border-radius:12px; padding:16px 18px; margin:0; }
-section.card.caution { border-left-color:var(--highlight); }
-h2 { font-size:1.1rem; color:var(--primary); margin:0 0 8px; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
-ul { padding-left:20px; margin:8px 0; }
-li { margin:4px 0; }
-li::marker { color:var(--primary); }
-.chip { display:inline-block; font-size:.8rem; font-weight:600; padding:2px 10px; border-radius:999px; background:var(--chip-bg); color:var(--chip-fg); }
-.button { display:inline-flex; align-items:center; min-height:44px; padding:10px 18px; border-radius:10px; background:var(--primary); color:var(--primary-contrast); text-decoration:none; font-weight:700; }
-.button:focus-visible, a:focus-visible { outline:3px solid var(--highlight); outline-offset:2px; }
-a { color:var(--primary); }
-code { font-family:ui-monospace,Consolas,monospace; word-break:break-all; background:var(--bg); border:1px solid var(--line); border-radius:4px; padding:0 4px; }
-.muted { color:var(--muted); }
-.warn { color:var(--expense); font-weight:700; }
-.ok { color:var(--ok-fg); background:var(--ok-bg); padding:6px 10px; border-radius:8px; }
-.beta { color:var(--highlight); font-weight:700; }
-
-.brandrow { display:flex; align-items:center; gap:12px; }
-.brandrow img { border-radius:10px; width:48px; height:48px; }
-.hero { display:flex; gap:20px; align-items:center; flex-wrap:wrap; }
-.hero img { width:200px; max-width:100%; height:auto; border-radius:16px; border:1px solid var(--line); }
-.hero .text { flex:1 1 240px; }
-.lede { margin:0 0 8px; font-size:1.05rem; }
-.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:12px; }
-.grid img { width:100%; height:auto; border-radius:10px; border:1px solid var(--line); background:var(--bg); }
-footer.legal { color:var(--muted); font-size:.9rem; text-align:left; margin-top:8px; }
-/* Screenshot lightbox */
-.grid a.shot { display:block; border-radius:10px; cursor:zoom-in; }
-.grid a.shot:focus-visible { outline:3px solid var(--highlight); outline-offset:2px; }
-.lightbox { border:none; padding:0; background:transparent; max-width:100vw; max-height:100vh; width:100%; height:100%; }
-.lightbox::backdrop { background:rgba(0,0,0,.85); }
-.lightbox .frame { position:relative; width:100%; height:100%; display:flex; align-items:center; justify-content:center; padding:56px 16px 16px; box-sizing:border-box; }
-.lightbox img { max-width:100%; max-height:100%; width:auto; height:auto; border-radius:10px; box-shadow:0 8px 32px rgba(0,0,0,.5); }
-.lightbox .close { position:absolute; top:12px; right:12px; min-width:44px; min-height:44px; border:none; border-radius:10px; background:var(--surface); color:var(--fg); font-size:1.4rem; cursor:pointer; }
-.lightbox .caption { position:absolute; left:16px; bottom:12px; color:#fff; margin:0; font-size:.95rem; }
-.lightbox .close:focus-visible { outline:3px solid var(--highlight); outline-offset:2px; }
-</style>
+<link rel="stylesheet" href="css/site.css">
+<script src="js/lightbox.js" defer></script>
 </head>
 <body>
-<header class="brand">
-  <div class="brandrow">
-    <img src="images/logo-150.png" alt="" width="48" height="48">
-    <span class="wordmark">Moneyflow</span>
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="./"><img src="images/logo-150.png" alt="" width="36" height="36">Moneyflow</a>
+    <nav aria-label="Site"><a href="./" aria-current="page">Home</a><a href="tour/">Tour</a><a href="privacy/">Privacy</a></nav>
   </div>
-  <p class="tagline">See where your money comes from and where it goes. Import your own statements and payslips; your data stays encrypted on your device (Desktop or Mobile).</p>
 </header>
 <div class="stripe" aria-hidden="true"></div>
 <dialog id="lightbox" class="lightbox" aria-label="Screenshot viewer">
@@ -88,43 +26,80 @@ footer.legal { color:var(--muted); font-size:.9rem; text-align:left; margin-top:
   </div>
 </dialog>
 <main>
-  <div class="cols">
-
-  <section class="card hero">
-  
-    <img src="images/wordmark-light.svg" alt="Moneyflow - Personal Finance box art" width="200" height="200">
-    <div class="text" style = "flex:0 1 1100px">
-      <p class="lede">Moneyflow is the personal finance app that runs entirely on your own device</p>
-      <p class="muted">No ads, no data selling and no tracking. It never connects to your bank. There are no bank logins, no account linking. Download statements and payslips as you normally do, drop them in, and see your money flow: what came in, where it went, and what is left.</p>
+  <section class="hero">
+    <div>
+      <h1>See where your money comes from and where it goes</h1>
+      <p class="sub">Import your own bank and card statements. No bank logins, no ads, no tracking: your data stays encrypted on your device.</p>
+      <div class="stores">
+        <a class="badge" href="https://apps.microsoft.com/detail/9nvbd5gg2llc?cid=DevShareMCLPCS"><img src="images/get-it-from-MS_en-US.png" alt="Get it from Microsoft" width="144" height="52"></a>
+        <span class="soon"><b>iPhone and iPad</b>Coming to the App Store</span>
+        <span class="soon"><b>Android</b>Coming to Google Play</span>
+      </div>
+      <a class="tourlink" href="tour/">&#9654; Watch the tour for your device</a>
     </div>
- <div></div>
-  <section class="card">
-	<h2>Microsoft Store</h2>
-	<p>Moneyflow for Windows is available in the Microsoft Store.</p>
-	<a href="https://apps.microsoft.com/detail/9nvbd5gg2llc?cid=DevShareMCLPCS" target="_blank" >
-	<img src="images/get-it-from-MS_en-US.png" width="200"/></a>
+    <div class="art">
+      <img class="desk" src="images/screenshot-02-home-light.png" alt="Moneyflow's Home screen on Windows, with made-up data" width="1366" height="768">
+      <img class="phone" src="images/app-home.jpg" alt="Moneyflow's Home screen on iPhone, with made-up data">
+    </div>
   </section>
-  <section class="card">
-	<h2>Take the tour</h2>
-	<p>See Moneyflow in 90 seconds, from setup to your first month, with made-up data.</p>
-	<a class="button" href="tour/">Watch the tour</a>
-  </section>
- <div></div>
-  </section>
-</div>
-  <div class="cols">
-    <div class="stack">
-      <section class="card">
-        <h2>Private by design</h2>
+
+  <div class="features">
+    <section class="feature">
+      <h2>Follow your money</h2>
+      <p>Income, spending and what you kept, in one picture.</p>
+      <div class="screen"><img src="images/app-money-flow.jpg" alt="Money flow on iPhone, with made-up data" loading="lazy"></div>
+    </section>
+    <section class="feature">
+      <h2>More than one country</h2>
+      <p>A profile for each, with its own currency and formats.</p>
+      <div class="screen low"><img src="images/app-profiles.jpg" alt="The profile switcher, with made-up data" loading="lazy"></div>
+    </section>
+    <section class="feature">
+      <h2>Hide amounts</h2>
+      <p>One tap hides every figure when someone is looking.</p>
+      <div class="screen"><img src="images/app-hidden-amounts-dark.jpg" alt="Home with amounts hidden, with made-up data" loading="lazy"></div>
+    </section>
+    <section class="feature">
+      <h2>Know what needs you</h2>
+      <p>Alerts for files held for review and overdue backups.</p>
+      <div class="screen"><img src="images/app-alerts.jpg" alt="The alerts list, with made-up data" loading="lazy"></div>
+    </section>
+    <section class="feature">
+      <h2>At a glance</h2>
+      <p>Widgets and Apple Watch on iPhone: percentages and category names, never amounts.</p>
+      <div class="screen"><img src="images/app-widgets.jpg" alt="Home Screen widgets, with made-up data" loading="lazy"></div>
+    </section>
+    <section class="feature">
+      <h2>Reports over time</h2>
+      <p>From your CSV, XLSX and PDF statements. Save as PDF, Excel or CSV.</p>
+      <div class="screen"><img src="images/app-reports-dark.jpg" alt="Reports in dark mode, with made-up data" loading="lazy"></div>
+    </section>
+  </div>
+
+  <section class="private">
+    <h2>Private by design</h2>
         <ul>
           <li>Your data is stored encrypted on your own device and opens with your passphrase</li>
           <li>No bank connections, bank logins, ads or tracking</li>
           <li>On iPhone and iPad the app makes no network connections at all</li>
           <li>On Windows nothing is sent anywhere unless you turn on update checks, and statements are read by a separate, restricted process</li>
         </ul>
-      </section>
-      <section class="card">
-        <h2>What you can do</h2>
+    <p><a href="privacy/">Read the privacy policy &rarr;</a></p>
+  </section>
+
+  <details>
+    <summary>Good to know</summary>
+        <ul>
+          <li>Keep your original statements and regular backups.</li>
+          <li>Password-protected PDFs and scanned pages are not supported yet.</li>
+          <li>Not every bank or payroll format is recognized yet. A file the app cannot read with confidence is held and not imported by guesswork.</li>
+          <li>The app is in English. Amounts and dates follow your profile's country.</li>
+          <li>Check imported figures against your statements. The app is not financial or tax advice.</li>
+          <li>If you lose both your passphrase and your recovery key, your data cannot be recovered.</li>
+        </ul>
+  </details>
+  <details>
+    <summary>Everything you can do</summary>
         <ul>
           <li>Import CSV, XLSX and PDF files</li>
           <li>See income and expenses, and how money flows between them</li>
@@ -137,45 +112,27 @@ footer.legal { color:var(--muted); font-size:.9rem; text-align:left; margin-top:
           <li>Back up and restore your data</li>
           <li>See alerts for files that need attention and for overdue backups</li>
         </ul>
-      </section>
-
-    </div>
-
-    <div class="stack">
-      <section class="card">
-        <h2>iPhone and iPad</h2>
+  </details>
+  <details>
+    <summary>On iPhone and iPad</summary>
         <ul>
           <li>Unlock with your passphrase, or optionally Face ID or Touch ID</li>
           <li>Save encrypted backups to Files and restore them later</li>
           <li>Optional Home Screen widgets and an Apple Watch glance that show percentages and category names, never amounts</li>
           <li>Needs iOS 17 or later</li>
         </ul>
-      </section>
-      <section class="card caution">
-        <h2>Good to know</h2>
-        <ul>
-          <li>Keep your original statements and regular backups.</li>
-          <li>Password-protected PDFs and scanned pages are not supported yet.</li>
-          <li>Not every bank or payroll format is recognized yet. A file the app cannot read with confidence is held and not imported by guesswork.</li>
-          <li>The app is in English. Amounts and dates follow your profile's country.</li>
-          <li>Check imported figures against your statements. The app is not financial or tax advice.</li>
-          <li>If you lose both your passphrase and your recovery key, your data cannot be recovered.</li>
-        </ul>
-      </section>
-      <section class="card caution">
-        <h2>Windows version</h2>
+  </details>
+  <details>
+    <summary>Windows version</summary>
         <ul>
           <li><span class="beta">The Windows version is a Beta release.</span> It is not fully tested.</li>
           <li>A copy downloaded outside the Microsoft Store is not code-signed, so Windows may show "Windows protected your PC". Choose <em>More info</em>, then <em>Run anyway</em>.</li>
           <li>Your data is kept in a "Moneyflow" folder in your user folder and stays there if you uninstall. Back up anyway.</li>
           <li>The app uses the Microsoft Edge WebView2 component that comes with Windows to show its window.</li>
         </ul>
-      </section>
-    </div>
-  </div>
-
-  <section class="card shots">
-    <h2>Screenshots (Windows)</h2>
+  </details>
+  <details>
+    <summary>More screenshots (Windows)</summary>
     <div class="grid">
 	<a class="shot" href="images/screenshot-01-light-and-dark.png" data-caption="Moneyflow in light and dark mode">
 	  <img src="images/screenshot-01-light-and-dark.png" alt="Moneyflow in light and dark mode" loading="lazy" width="1366" height="768">
@@ -203,10 +160,9 @@ footer.legal { color:var(--muted); font-size:.9rem; text-align:left; margin-top:
 	</a>
     </div>
     <p class="muted">Screenshots use made-up data only.</p>
-  </section>
+  </details>
 
   <footer class="legal">&copy; 2026 Wise Tech. All rights reserved. <a href="tour/">Take the tour</a> · <a href="privacy/">Privacy policy</a> · Support: <a href="mailto:wisetechnology360@gmail.com">wisetechnology360@gmail.com</a></footer>
 </main>
-
 </body>
 </html>
