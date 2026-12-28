@@ -6,89 +6,80 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#1d5c8f">
 <link rel="shortcut icon" type="image/x-icon" href="../images/favicon.ico">
-<script src="../js/tour.js" defer></script>
 <title>Take the tour - Moneyflow - Personal Finance</title>
-<!-- The app's "Watch the tour" opens this page (ONB-04, HELP-03, D-334). The video is recorded by web/video/ in the
-     app's repository; the captions below are its transcript.txt. Change both together. -->
-<style>
-:root {
-  color-scheme: light dark;
-  --primary:#1d5c8f; --primary-contrast:#ffffff; --bg:#ffffff; --surface:#f4f5f8; --fg:#1a1a1a;
-  --muted:#4a4f57; --highlight:#8f5f00; --line:#d9dde3;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --primary:#8cc4f0; --primary-contrast:#0a2740; --bg:#121212; --surface:#1e1e1e; --fg:#eaeaea;
-    --muted:#b0b6bf; --highlight:#e69f00; --line:#333740;
-  }
-}
-* { box-sizing: border-box; }
-body { margin:0; font:16px/1.5 "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color:var(--fg); background:var(--bg); }
-header.brand { background:var(--primary); color:var(--primary-contrast); padding:28px 32px 22px; }
-.brandrow { display:flex; align-items:center; gap:12px; }
-.brandrow img { border-radius:10px; width:48px; height:48px; }
-.wordmark { display:block; font-size:1.6rem; font-weight:700; letter-spacing:.2px; color:inherit; text-decoration:none; }
-.tagline { margin:4px 0 0; opacity:.92; }
-.stripe { height:6px; background:linear-gradient(90deg,#e69f00 0 14.2857%,#56b4e9 0 28.5714%,#009e73 0 42.8571%,#f0e442 0 57.1428%,#0072b2 0 71.4285%,#d55e00 0 85.7142%,#cc79a7 0 100%); }
-main { margin:0 auto; padding:24px 32px 48px; max-width:960px; }
-h1 { font-size:1.5rem; margin:0 0 8px; }
-h2 { font-size:1.1rem; color:var(--primary); margin:28px 0 8px; }
-ol { padding-left:24px; margin:8px 0; }
-li { margin:6px 0; }
-li::marker { color:var(--primary); }
-a { color:var(--primary); overflow-wrap:anywhere; }
-a:focus-visible, button:focus-visible { outline:3px solid var(--highlight); outline-offset:2px; }
-.muted { color:var(--muted); }
-.player { position:relative; aspect-ratio:16 / 9; width:100%; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--surface); }
-.player img, .player iframe { display:block; width:100%; height:100%; border:0; object-fit:cover; }
-.player button { position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); min-height:48px; padding:12px 22px; border:0; border-radius:12px; background:var(--primary); color:var(--primary-contrast); font:inherit; font-weight:700; cursor:pointer; box-shadow:0 4px 18px rgba(0,0,0,.35); }
-.player button:disabled { cursor:default; opacity:.92; }
-footer.legal { color:var(--muted); font-size:.9rem; margin-top:32px; border-top:1px solid var(--line); padding-top:12px; }
-</style>
+<!-- The app's "Watch the tour" opens this page (ONB-04, HELP-03, D-334). The videos are recorded by web/video/ in
+     the app's repository: tour.spec.ts (Windows; the list below is its transcript.txt) and mobile.spec.ts (the other
+     four; its captions are on screen). Change the two together. -->
+<link rel="stylesheet" href="../css/site.css">
+<script src="../js/tour.js" defer></script>
 </head>
 <body>
-<header class="brand">
-  <div class="brandrow">
-    <img src="../images/logo-150.png" alt="" width="48" height="48">
-    <a class="wordmark" href="../">Moneyflow</a>
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="../"><img src="../images/logo-150.png" alt="" width="36" height="36">Moneyflow</a>
+    <nav aria-label="Site"><a href="../">Home</a><a href="../tour/" aria-current="page">Tour</a><a href="../privacy/">Privacy</a></nav>
   </div>
-  <p class="tagline">Take the tour</p>
 </header>
 <div class="stripe" aria-hidden="true"></div>
 <main>
-  <h1>Moneyflow - Personal Finance in 90 seconds</h1>
-  <p>Setup, adding accounts, importing statements and payslips, fixing a category, and then Home, Money, Reports, the dark theme and Help. The video has no sound; the captions are on screen and written out below. Everything in it is made-up data.</p>
+  <h1>Moneyflow on Windows, iPhone, iPad and Android</h1>
+  <p class="sub">Pick your device to watch its tour. No sound; all data is made up.</p>
 
-  <!-- Set data-video to the YouTube video's 11-character id (the part after watch?v=). -->
-  <div class="player" id="tour-player" data-video="QiivBSdLoto">
-    <img src="../images/tour-poster.png" alt="Moneyflow's Home screen from the tour, with made-up data" width="1280" height="720">
-    <button type="button">Play the tour</button>
+  <!-- To publish a video, set the tile's data-video to the YouTube id (the part after watch?v= or youtu.be/). -->
+  <div class="tiles" role="group" aria-label="Device">
+    <button type="button" class="tile" data-device="windows" data-name="Windows" data-poster="../images/tour-poster.png" data-video="QiivBSdLoto" aria-pressed="true">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 20h20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Windows</span><small class="ok">Microsoft Store</small>
+    </button>
+    <button type="button" class="tile" data-device="iphone" data-name="iPhone" data-poster="../images/tour-iphone.jpg" data-video="" aria-pressed="false">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>iPhone</span><small>Coming soon</small>
+    </button>
+    <button type="button" class="tile" data-device="ipad" data-name="iPad" data-poster="../images/tour-ipad.jpg" data-video="" aria-pressed="false">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>iPad</span><small>Coming soon</small>
+    </button>
+    <button type="button" class="tile" data-device="android-phone" data-name="Android phone" data-poster="../images/tour-android-phone.jpg" data-video="" aria-pressed="false">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Android phone</span><small>Coming soon</small>
+    </button>
+    <button type="button" class="tile" data-device="android-tablet" data-name="Android tablet" data-poster="../images/tour-android-tablet.jpg" data-video="" aria-pressed="false">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Android tablet</span><small>Coming soon</small>
+    </button>
   </div>
-  <!--<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/QiivBSdLoto?si=5RNRaiRaCM2UXX0M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>-->
-  <p class="muted">The video plays from YouTube. Nothing is loaded from YouTube until you press Play; then YouTube's privacy-enhanced player is used, under Google's terms. You can also <a id="tour-youtube" href="https://www.youtube.com/">watch it on YouTube</a>.</p>
 
-  <h2>What the video shows</h2>
-  <ol>
-    <li>Moneyflow - Personal Finance keeps your money on your own computer. Everything here is made-up data.</li>
-    <li>First, a passphrase. It encrypts everything the app stores.</li>
-    <li>Write down your recovery key. It is the only way back in if you forget the passphrase.</li>
-    <li>A profile is one country’s money: here, the United States in US dollars.</li>
-    <li>Theme, auto-lock, backups and update checks: choose now, or skip and change them later.</li>
-    <li>Add the accounts your files come from: a checking account, a card and your employer.</li>
-    <li>Download statements and payslips yourself, then drop them in. Moneyflow never connects to your bank.</li>
-    <li>Each file is checked before anything is saved: totals must add up, and duplicates are skipped.</li>
-    <li>Most rows arrive with a category. Fix one that did not, and apply it to the same payee’s other rows.</li>
-    <li>Home shows your month: money in, money out, and what you kept.</li>
-    <li>Below: where the money came from and where it went.</li>
-    <li>Money › Income: your pay from each payslip, from gross pay to take-home.</li>
-    <li>Money › Expenses: spending by category, biggest first. Open any row to see what is behind it.</li>
-    <li>Reports: cash flow over time, to print or save as PDF, Excel or CSV.</li>
-    <li>Prefer dark? Choose the theme in App settings.</li>
-    <li>Help explains each import message and what to do. Your data stays encrypted on this computer.</li>
-    <li>Moneyflow - Personal Finance. Get it from Microsoft Store.</li>
-  </ol>
+  <div class="player" id="tour-player">
+    <img src="../images/tour-poster.png" alt="Moneyflow on Windows, with made-up data" width="1280" height="720">
+    <button type="button">&#9654; Play Windows tour</button>
+  </div>
+  <div class="under">
+    <a id="tour-youtube" href="https://www.youtube.com/watch?v=QiivBSdLoto">Watch on YouTube</a>
+    <span class="muted">Nothing loads from YouTube until you press Play; then its privacy-enhanced player is used, under Google's terms.</span>
+  </div>
+  <div class="stores tour-store" data-store="windows"><a class="badge" href="https://apps.microsoft.com/detail/9nvbd5gg2llc?cid=DevShareMCLPCS"><img src="../images/get-it-from-MS_en-US.png" alt="Get it from Microsoft" width="144" height="52"></a></div>
+  <div class="stores tour-store" data-store="iphone" hidden><span class="soon"><b>iPhone</b>Coming to the App Store</span></div>
+  <div class="stores tour-store" data-store="ipad" hidden><span class="soon"><b>iPad</b>Coming to the App Store</span></div>
+  <div class="stores tour-store" data-store="android-phone" hidden><span class="soon"><b>Android phone</b>Coming to Google Play</span></div>
+  <div class="stores tour-store" data-store="android-tablet" hidden><span class="soon"><b>Android tablet</b>Coming to Google Play</span></div>
 
-  <p><a href="https://apps.microsoft.com/detail/9nvbd5gg2llc?cid=DevShareMCLPCS">Get Moneyflow from Microsoft Store</a></p>
+  <details id="tour-transcript">
+    <summary>What the Windows video shows</summary>
+    <ol>
+          <li>Moneyflow - Personal Finance keeps your money on your own computer. Everything here is made-up data.</li>
+          <li>First, a passphrase. It encrypts everything the app stores.</li>
+          <li>Write down your recovery key. It is the only way back in if you forget the passphrase.</li>
+          <li>A profile is one country’s money: here, the United States in US dollars.</li>
+          <li>Theme, auto-lock, backups and update checks: choose now, or skip and change them later.</li>
+          <li>Add the accounts your files come from: a checking account, a card and your employer.</li>
+          <li>Download statements and payslips yourself, then drop them in. Moneyflow never connects to your bank.</li>
+          <li>Each file is checked before anything is saved: totals must add up, and duplicates are skipped.</li>
+          <li>Most rows arrive with a category. Fix one that did not, and apply it to the same payee’s other rows.</li>
+          <li>Home shows your month: money in, money out, and what you kept.</li>
+          <li>Below: where the money came from and where it went.</li>
+          <li>Money › Income: your pay from each payslip, from gross pay to take-home.</li>
+          <li>Money › Expenses: spending by category, biggest first. Open any row to see what is behind it.</li>
+          <li>Reports: cash flow over time, to print or save as PDF, Excel or CSV.</li>
+          <li>Prefer dark? Choose the theme in App settings.</li>
+          <li>Help explains each import message and what to do. Your data stays encrypted on this computer.</li>
+          <li>Moneyflow - Personal Finance. Get it from Microsoft Store.</li>
+        </ol>
+  </details>
 
   <footer class="legal">&copy; 2026 Wise Tech. All rights reserved. <a href="../">Moneyflow home</a> · <a href="../privacy/">Privacy policy</a></footer>
 </main>
